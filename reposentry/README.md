@@ -1,5 +1,7 @@
 # RepoSentry
 
+[![CI](https://github.com/oguzpaksoy/oguzpaksoy/actions/workflows/projects.yml/badge.svg)](https://github.com/oguzpaksoy/oguzpaksoy/actions/workflows/projects.yml)
+
 **RepoSentry** is a small .NET CLI that gives reviewers a repeatable first-pass report for a repository. It checks for project signals that are easy to miss in LLM-generated changes: documentation, license, tests, CI, and a recognizable project manifest. Optional native checks can run supported test commands without invoking a shell.
 
 ## Quick start
