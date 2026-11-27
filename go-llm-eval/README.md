@@ -1,5 +1,7 @@
 # LLM Eval Go
 
+[![CI](https://github.com/oguzpaksoy/oguzpaksoy/actions/workflows/projects.yml/badge.svg)](https://github.com/oguzpaksoy/oguzpaksoy/actions/workflows/projects.yml)
+
 A dependency-free Go CLI for comparing LLM predictions with expected outputs from JSONL datasets. It reports exact match, JSON-normalized match, missing predictions, and invalid JSON outputs. The report is deterministic and suitable for CI gates.
 
 ## Run
