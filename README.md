@@ -4,8 +4,8 @@ Computer Engineering student at **Tarsus University**, learning cybersecurity an
 
 ## Featured projects
 
-- [RepoSentry](https://github.com/oguzpaksoy/oguzpaksoy/tree/main/reposentry) — C# repository hygiene and validation CLI for reviewing LLM-generated changes. It reports missing project signals and can optionally run supported native checks.
-- [LLM Eval Go](https://github.com/oguzpaksoy/oguzpaksoy/tree/main/go-llm-eval) — dependency-free Go evaluator for JSONL model outputs, with exact and normalized match metrics and CI thresholds.
+- [RepoSentry](https://github.com/oguzpaksoy/RepoSentry) — C# repository hygiene and validation CLI for reviewing LLM-generated changes. Includes optional native checks and GitHub Actions CI.
+- [LLM-Eval-Go](https://github.com/oguzpaksoy/LLM-Eval-Go) — dependency-free Go evaluator for JSONL model outputs, with exact and normalized match metrics and CI thresholds.
 - [LinkGuard Lab](https://github.com/oguzpaksoy/oguzpaksoy/tree/main/linkguard) — browser-side URL risk awareness demo.
 
 ## Current focus
