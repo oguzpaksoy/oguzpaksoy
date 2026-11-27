@@ -1,0 +1,3 @@
+{"id":"json-object-order","expected":{"status":"ok","count":3}}
+{"id":"string-trim","expected":"approved"}
+{"id":"type-is-important","expected":{"result":true}}

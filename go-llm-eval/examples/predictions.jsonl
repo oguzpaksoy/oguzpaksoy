@@ -1,0 +1,3 @@
+{"id":"json-object-order","actual":{"count":3,"status":"ok"}}
+{"id":"string-trim","actual":"approved "}
+{"id":"type-is-important","actual":{"result":"true"}}
